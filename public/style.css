@@ -1,0 +1,129 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #1e1e24;
+    color: #fff;
+    height: 100vh;
+}
+
+/* Pantalla Login */
+.centered-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+.login-box {
+    background: #2a2a35;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    text-align: center;
+}
+.login-box input {
+    padding: 10px;
+    width: 80%;
+    margin-bottom: 15px;
+    border-radius: 4px;
+    border: none;
+}
+.login-box button, #chat-footer button {
+    padding: 10px 20px;
+    background: #00adb5;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.login-box button:hover, #chat-footer button:hover {
+    background: #007c82;
+}
+
+/* Pantalla Chat */
+#chat-screen {
+    display: flex;
+    height: 100vh;
+}
+#sidebar {
+    width: 25%;
+    background: #25252b;
+    border-right: 1px solid #333;
+    padding: 20px;
+    box-sizing: border-box;
+}
+#user-list {
+    list-style: none;
+    padding: 0;
+}
+#user-list li {
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.group-channel-btn {
+    background: #3a3a45;
+    text-align: center;
+}
+.group-channel-btn:hover { background: #4e4e5d; }
+.user-item { background: #2e2e38; }
+.user-item:hover { background: #00adb5; color: black; }
+
+/* Área de Chat */
+#chat-area {
+    width: 75%;
+    display: flex;
+    flex-direction: column;
+    background: #1e1e24;
+}
+#chat-header {
+    background: #25252b;
+    padding: 10px 20px;
+    border-bottom: 1px solid #333;
+}
+#messages {
+    flex-grow: 1;
+    padding: 20px;
+    overflow-y: auto;
+}
+#messages p {
+    background: #2a2a35;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    width: fit-content;
+    max-width: 70%;
+}
+.my-message {
+    background: #00adb5 !important;
+    color: black;
+    margin-left: auto;
+}
+.private-received {
+    background: #ff5722 !important;
+    color: white;
+}
+.system-notice {
+    background: transparent !important;
+    color: #777;
+    font-style: italic;
+    width: 100% !important;
+    text-align: center;
+}
+#chat-footer {
+    display: flex;
+    padding: 20px;
+    background: #25252b;
+}
+#chat-footer input {
+    flex-grow: 1;
+    padding: 12px;
+    border-radius: 4px;
+    border: none;
+    margin-right: 10px;
+    background: #3a3a45;
+    color: white;
+}
